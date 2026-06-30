@@ -1,0 +1,71 @@
+---
+title: "What's next?"
+subtitle: "Navigating academia and industry as<br>an early-career researcher in psychology"
+author: "-<br>EPC / APCV, Auckland"
+format:
+  revealjs:
+    theme: [default, styles.scss]
+    slide-number: true
+    chalkboard: true
+    center-title-slide: true
+    auto-stretch: false
+    css: [research-program-styles.css]
+    template-partials:
+      - title-slide.html
+filters:
+  - slide-wrapper.lua
+title-slide-attributes:
+  data-background-color: "#000F46"
+  data-background-image: /media/images/auckland.avif
+  data-background-opacity: "0.4"
+  data-background-size: cover
+date: 2026-07-01
+date-format: long
+---
+
+![](media/images/ecr-panellists.png){.abs-center width="110%"}
+
+------------------------------------------------------------------------
+
+![](media/images/corey1.png){.abs-center width="40%"}
+
+------------------------------------------------------------------------
+
+![](media/images/saoirse1.png){.abs-center width="40%"}
+
+------------------------------------------------------------------------
+
+![](media/images/will1.png){.abs-center width="40%"}
+
+------------------------------------------------------------------------
+
+![](media/images/rachel1.png){.abs-center width="40%"}
+
+------------------------------------------------------------------------
+
+![](media/images/gina1.png){.abs-center width="40%"}
+
+## General discussion {.title-center .abs-center}
+
+## Postdoctoral positions? {.title-center .abs-center}
+
+## Grant writing? {.title-center .abs-center}
+
+## Academia vs. industry? {.title-center .abs-center}
+
+## Research vs. teaching roles? {.title-center .abs-center}
+
+## Audience Questions {.title-center .abs-center}
+
+## Student Social 5pm Thursday
+
+![](media/images/student-social.png){.abs-center width="50%"}
+
+## Thank you! {.title-center .abs-center}
+
+```{=html}
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="research-program-viz.js"></script>
+<!-- <script type="text/javascript" src="zoomer.js"></script> -->
+<script type="text/javascript" src="audio_player.js"></script>
+```
