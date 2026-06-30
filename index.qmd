@@ -16,11 +16,16 @@ filters:
   - slide-wrapper.lua
 title-slide-attributes:
   data-background-color: "#000F46"
-  data-background-image: /media/images/auckland.avif
+  data-background-image: ./media/images/auckland.avif
   data-background-opacity: "0.4"
   data-background-size: cover
 date: 2026-07-01
 date-format: long
+---
+
+
+![](media/images/auckland.avif){.abs-center width="70%"}
+
 ---
 
 ![](media/images/ecr-panellists.png){.abs-center width="110%"}
